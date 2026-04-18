@@ -1,0 +1,7 @@
+# Erudite fork hygiene — see ERUDITE_FORK_NOTES.md for context.
+#
+# `enterprise/` is commercial-licensed (Intuitem Commercial License).
+# We must not modify, copy from, or derive work from this directory on
+# our fork. PRs touching this path require explicit Erudite engineering
+# review before any push.
+enterprise/   @mmshahid
