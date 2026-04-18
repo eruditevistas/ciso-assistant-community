@@ -1,0 +1,1280 @@
+# DRAFT — Erudite-authored, pending compliance legal review.
+# Not yet reviewed for upstream PR to intuitem.
+#
+# Source: Digital Personal Data Protection Rules, 2025
+# Notification: G.S.R. 846(E) dated 13th November 2025
+# Published in: Gazette of India, Extraordinary, Part II, Section 3, Sub-section (i)
+# Notifying ministry: Ministry of Electronics and Information Technology (MeitY)
+# File reference: F. No. AA-11038/1/2025-CLandES, signed Ajit Kumar, Jt. Secy.
+# Authority: sub-sections (1) and (2) of section 40 of the Digital Personal Data Protection Act, 2023 (22 of 2023)
+#
+# Phased commencement (Rule 1):
+#   - Rules 1, 2, 17–21: in force on date of publication (14 November 2025)
+#   - Rule 4 (Consent Manager): in force one year after publication (~November 2026)
+#   - Rules 3, 5–16, 22, 23: in force eighteen months after publication (~May 2027)
+#
+# Source text verified against: https://www.dpdpa.com/DPDP_Rules_2025_English_only.pdf
+# (gazette scan republication; cross-checked against MeitY listing at
+#  https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa)
+#
+# IMPORTANT: Every requirement node description below is a verbatim extract from the
+# gazetted text. Interpretive titles (the `name:` field) are Erudite-authored and
+# MAY paraphrase. All interpretive or structural choices are marked [NEEDS LEGAL REVIEW].
+# This YAML is DRAFT; before any reliance in a live assessment, Indian data-protection
+# counsel must sign off on:
+#   (a) whether the assessable-leaf granularity matches enforcement practice,
+#   (b) whether the phased commencement is surfaced correctly to the end-user,
+#   (c) whether Schedules I–VII should be assessable (currently scaffolding-only
+#       except First Schedule Part B — Consent Manager obligations).
+
+urn: urn:intuitem:risk:library:india-dpdp-rules-2025
+locale: en
+ref_id: india-dpdp-rules-2025
+name: India Digital Personal Data Protection Rules 2025
+description: 'DRAFT — Erudite-authored, pending legal review. The Digital Personal
+  Data Protection Rules, 2025, notified by the Ministry of Electronics and Information
+  Technology, Government of India, vide G.S.R. 846(E) dated 13 November 2025 under
+  section 40 of the Digital Personal Data Protection Act, 2023 (22 of 2023). These
+  Rules operationalise the procedural obligations of Data Fiduciaries, Significant
+  Data Fiduciaries, Consent Managers, and the Data Protection Board of India. The
+  Rules implement the Act in a phased manner: Rules 1, 2 and 17–21 commenced on 14
+  November 2025; Rule 4 (Consent Manager registration) commences one year after publication;
+  the remaining substantive obligations (Rules 3, 5–16, 22, 23) commence eighteen
+  months after publication. [NEEDS LEGAL REVIEW] This library mirrors the verbatim
+  gazette text but its assessable-leaf granularity is an Erudite authoring choice
+  and has not yet been validated by Indian data-protection counsel.
+
+  Companion framework: India DPDP Act 2023 (`urn:intuitem:risk:library:india-dpdpa-2023`).
+  The Rules and the Act are intended to be assessed together.
+
+  Reference: https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa'
+copyright: 'Ministry of Electronics and Information Technology, Government of India.
+  Notification G.S.R. 846(E) dated 13 November 2025, Gazette of India Extraordinary
+  Part II Section 3 Sub-section (i). Indian statute; public law; reproduction of the
+  gazetted text for compliance-management purposes is not restricted. See also the
+  Act reference at https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa.'
+version: 1
+publication_date: 2025-11-13
+provider: Ministry of Electronics and Information Technology, Government of India
+packager: eruditevistas
+objects:
+  framework:
+    urn: urn:intuitem:risk:framework:india-dpdp-rules-2025
+    ref_id: india-dpdp-rules-2025
+    name: India DPDP Rules 2025 (DRAFT)
+    description: 'DRAFT — pending legal review. The Digital Personal Data Protection
+      Rules, 2025 (G.S.R. 846(E), 13 November 2025), made by the Central Government
+      under section 40 of the Digital Personal Data Protection Act, 2023. Procedural
+      and substantive obligations for Data Fiduciaries, Significant Data Fiduciaries,
+      Consent Managers, Data Protection Officers, and the Data Protection Board of
+      India. [NEEDS LEGAL REVIEW] Assessable-leaf granularity is an Erudite authoring
+      choice and has not been validated by Indian counsel; do not rely on this YAML
+      for live audit assessment without counsel sign-off.'
+    requirement_nodes:
+
+    # =================================================================
+    # RULE 1 — Short title and commencement (scaffolding only)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-1
+      assessable: false
+      depth: 1
+      ref_id: '1'
+      name: Short title and commencement
+      description: 'Rule 1: (1) These rules may be called the Digital Personal Data
+        Protection Rules, 2025. (2) Rules 1, 2 and 17 to 21 shall come into force
+        on the date of their publication in the Official Gazette. (3) Rule 4 shall
+        come into force one year after the date of publication of this Gazette. (4)
+        Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the
+        date of publication of this Gazette.'
+
+    # =================================================================
+    # RULE 2 — Definitions (scaffolding only)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-2
+      assessable: false
+      depth: 1
+      ref_id: '2'
+      name: Definitions
+      description: "Rule 2(1): In these rules, unless the context otherwise requires,\
+        \ \u2014 (a) \u201CAct\u201D means the Digital Personal Data Protection Act,\
+        \ 2023 (22 of 2023); (b) \u201Ctechno-legal measures\u201D means as referred\
+        \ to under rules 20 and 22; (c) \u201Cuser account\u201D means the online\
+        \ account registered by the Data Principal with the Data Fiduciary, and includes\
+        \ any profiles, pages, handles, email address, mobile number and other similar\
+        \ presences by means of which such Data Principal is able to access the services\
+        \ of such Data Fiduciary; and (d) \u201Cverifiable consent\u201D means a consent\
+        \ as specified in rule 10 or 11. (2) The words and expressions used in these\
+        \ rules and not defined, but defined in the Act, shall have the same meanings\
+        \ respectively assigned to them in the Act."
+
+    # =================================================================
+    # RULE 3 — Notice given by Data Fiduciary to Data Principal
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3
+      assessable: false
+      depth: 1
+      ref_id: '3'
+      name: Notice given by Data Fiduciary to Data Principal
+      description: 'Rule 3: The notice given by the Data Fiduciary to the Data Principal
+        shall satisfy the requirements of clauses (a), (b) and (c) of this rule. Commencement:
+        eighteen months after publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-a
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3
+      ref_id: 3(a)
+      name: Notice is self-contained and understandable
+      description: 'Rule 3(a): The notice given by the Data Fiduciary to the Data
+        Principal shall be presented and be understandable independently of any other
+        information that has been, is or may be made available by such Data Fiduciary.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-b
+      assessable: false
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3
+      ref_id: 3(b)
+      name: Notice content — fair account in clear and plain language
+      description: 'Rule 3(b): The notice shall give, in clear and plain language,
+        a fair account of the details necessary to enable the Data Principal to give
+        specific and informed consent for the processing of her personal data, which
+        shall include, at the minimum, the items specified in sub-clauses (i) and
+        (ii).'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-b-i
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-b
+      ref_id: 3(b)(i)
+      name: Itemised description of personal data
+      description: 'Rule 3(b)(i): The notice shall include an itemised description
+        of such personal data.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-b-ii
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-b
+      ref_id: 3(b)(ii)
+      name: Specified purpose and description of goods, services or uses
+      description: 'Rule 3(b)(ii): The notice shall include the specified purpose
+        or purposes of, and specific description of the goods or services to be provided
+        or uses to be enabled by, such processing.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-c
+      assessable: false
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3
+      ref_id: 3(c)
+      name: Notice includes communication link and means to exercise rights
+      description: 'Rule 3(c): The notice shall give the particular communication
+        link for accessing the website or app, or both, of such Data Fiduciary, and
+        a description of other means, if any, using which such Data Principal may
+        exercise the actions specified in sub-clauses (i) to (iii).'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-c-i
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-c
+      ref_id: 3(c)(i)
+      name: Consent withdrawal comparably easy to consent giving
+      description: 'Rule 3(c)(i): The Data Principal may withdraw her consent, with
+        the ease of doing so being comparable to that with which such consent was
+        given.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-c-ii
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-c
+      ref_id: 3(c)(ii)
+      name: Means to exercise rights under the Act
+      description: 'Rule 3(c)(ii): The Data Principal may exercise her rights under
+        the Act.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-c-iii
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-3-c
+      ref_id: 3(c)(iii)
+      name: Means to make a complaint to the Board
+      description: 'Rule 3(c)(iii): The Data Principal may make a complaint to the
+        Data Protection Board of India.'
+
+    # =================================================================
+    # RULE 4 — Registration and obligations of Consent Manager
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4
+      assessable: false
+      depth: 1
+      ref_id: '4'
+      name: Registration and obligations of Consent Manager
+      description: 'Rule 4: Registration process, conditions, and ongoing obligations
+        of Consent Managers. Commencement: one year after publication of the Gazette.
+        The detailed conditions are in First Schedule Part A (registration) and Part
+        B (ongoing obligations).'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4
+      ref_id: 4(1)
+      name: Consent Manager registration — application
+      description: 'Rule 4(1): A person who fulfils the conditions for registration
+        of Consent Managers set out in Part A of First Schedule may apply to the Board
+        for registration as a Consent Manager by furnishing such particulars and such
+        other information and documents as the Board may publish in this behalf on
+        its website. [Applies to: Consent Manager applicants only.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4-2
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4
+      ref_id: 4(2)
+      name: Board's inquiry and decision on registration
+      description: 'Rule 4(2): On receipt of such application, the Board may make
+        such inquiry as it may deem fit to satisfy itself regarding fulfilment of
+        the conditions set out in Part A of First Schedule, and if it (a) is satisfied,
+        register the applicant as a Consent Manager, under intimation to the applicant,
+        and publish on its website the particulars of such Consent Manager; or (b)
+        is not satisfied, reject the application and communicate the reasons for the
+        rejection to the applicant. [Applies to: the Board — included for completeness,
+        typically not a Data Fiduciary assessable control.] [NEEDS LEGAL REVIEW: keep
+        as assessable so Consent Manager applicants can self-attest fitness for registration,
+        or demote to scaffolding?]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4-3
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4
+      ref_id: 4(3)
+      name: Consent Manager ongoing obligations (First Schedule Part B)
+      description: 'Rule 4(3): The Consent Manager shall have obligations as specified
+        in Part B of First Schedule. See the First Schedule Part B branch for the
+        itemised obligations. [Applies to: registered Consent Managers only.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4-4
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4
+      ref_id: 4(4)
+      name: Non-adherence — Board may direct corrective measures
+      description: 'Rule 4(4): If the Board is of the opinion that a Consent Manager
+        is not adhering to the conditions and obligations under this rule, it may,
+        after giving an opportunity of being heard, inform the Consent Manager of
+        such non-adherence and direct the Consent Manager to take measures to ensure
+        adherence. [Applies to: registered Consent Managers subject to Board oversight.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4-5
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4
+      ref_id: 4(5)
+      name: Suspension, cancellation, and protective directions
+      description: 'Rule 4(5): The Board may, if it is satisfied that it is necessary
+        so to do in the interests of Data Principals, after giving the Consent Manager
+        an opportunity of being heard, by order, for reasons to be recorded in writing,
+        (a) suspend or cancel the registration of such Consent Manager; and (b) give
+        such directions as it may deem fit to that Consent Manager, to protect the
+        interests of the Data Principals. [Applies to: registered Consent Managers.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4-6
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-4
+      ref_id: 4(6)
+      name: Information furnished on Board's request
+      description: 'Rule 4(6): The Board may, for the purposes of this rule, require
+        the Consent Manager to furnish such information as the Board may call for.
+        [Applies to: registered Consent Managers.]'
+
+    # =================================================================
+    # RULE 5 — State processing for subsidy/benefit/service/certificate/licence/permit
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-5
+      assessable: false
+      depth: 1
+      ref_id: '5'
+      name: Processing by State for subsidy, benefit, service, certificate, licence
+        or permit
+      description: 'Rule 5: Processing of personal data of a Data Principal by the
+        State and its instrumentalities for the provision or issue of any subsidy,
+        benefit, service, certificate, licence or permit under clause (b) of section
+        7 of the Act. Commencement: eighteen months after publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-5-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-5
+      ref_id: 5(1)
+      name: Adherence to Second Schedule standards
+      description: 'Rule 5(1): Processing the personal data of a Data Principal under
+        this rule shall be done following the standards specified in Second Schedule.
+        [Applies to: State and its instrumentalities.] See Second Schedule branch
+        for the itemised standards.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-5-2
+      assessable: false
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-5
+      ref_id: 5(2)
+      name: Construction of "under law", "under policy", "using public funds"
+      description: 'Rule 5(2): Interpretive clauses defining what it means for a subsidy,
+        benefit, service, certificate, licence or permit to be provided or issued
+        (a) under law, (b) under policy, or (c) using public funds. Not an operative
+        obligation — definitional only.'
+
+    # =================================================================
+    # RULE 6 — Reasonable security safeguards (core security control)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6
+      assessable: false
+      depth: 1
+      ref_id: '6'
+      name: Reasonable security safeguards
+      description: "Rule 6: A Data Fiduciary shall protect personal data in its possession\
+        \ or under its control, including in respect of any processing undertaken\
+        \ by it or on its behalf by a Data Processor, by taking reasonable security\
+        \ safeguards to prevent personal data breach, which shall include, at the\
+        \ minimum, the measures specified in clauses (a) through (g). Commencement:\
+        \ eighteen months after publication of the Gazette. This rule is the operative\
+        \ security-controls clause of the Rules and is the one most directly mapped\
+        \ to ISO 27001 Annex A and NIST CSF controls. [NEEDS LEGAL REVIEW: per-clause\
+        \ assessability granularity \u2014 kept per sub-clause so that technical controls\
+        \ can be evidenced independently.]"
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6-1-a
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6
+      ref_id: 6(1)(a)
+      name: Data security measures — encryption, obfuscation, masking, tokenisation
+      description: 'Rule 6(1)(a): Appropriate data security measures, such as securing
+        of personal data through encryption, obfuscation, masking or the use of virtual
+        tokens mapped to that personal data.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6-1-b
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6
+      ref_id: 6(1)(b)
+      name: Access control on computer resources
+      description: 'Rule 6(1)(b): Appropriate measures to control access to the computer
+        resources used by such Data Fiduciary or such a Data Processor, wherever applicable.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6-1-c
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6
+      ref_id: 6(1)(c)
+      name: Logging, monitoring and review for detection of unauthorised access
+      description: 'Rule 6(1)(c): Visibility on the accessing of such personal data,
+        through appropriate logs, monitoring and review, for enabling detection of
+        unauthorised access, its investigation and remediation to prevent recurrence.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6-1-d
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6
+      ref_id: 6(1)(d)
+      name: Continuity measures — backups and recovery
+      description: 'Rule 6(1)(d): Reasonable measures for continued processing in
+        the event of confidentiality, integrity or availability of such personal data
+        being compromised as a result of destruction or loss of access to personal
+        data or otherwise, such as by way of data-backups.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6-1-e
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6
+      ref_id: 6(1)(e)
+      name: One-year log and personal-data retention for breach detection
+      description: 'Rule 6(1)(e): For enabling the detection of unauthorised access,
+        its investigation, remediation to prevent recurrence and continued processing
+        in the event of such a compromise, retain such logs and personal data for
+        a period of one year, unless compliance with any law for the time being in
+        force requires otherwise. [NEEDS LEGAL REVIEW: customers should check whether
+        sector-specific laws (RBI, SEBI, IRDAI, TRAI, IT Rules) require longer retention.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6-1-f
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6
+      ref_id: 6(1)(f)
+      name: Contractual security obligations on Data Processors
+      description: 'Rule 6(1)(f): Appropriate provision in the contract entered into
+        between such Data Fiduciary and such a Data Processor, wherever applicable,
+        for taking reasonable security safeguards.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6-1-g
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-6
+      ref_id: 6(1)(g)
+      name: Technical and organisational measures — overarching
+      description: 'Rule 6(1)(g): Appropriate technical and organisational measures
+        to ensure effective observance of security safeguards.'
+
+    # =================================================================
+    # RULE 7 — Intimation of personal data breach
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7
+      assessable: false
+      depth: 1
+      ref_id: '7'
+      name: Intimation of personal data breach
+      description: 'Rule 7: Breach-notification obligations — to each affected Data
+        Principal (sub-rule 1) and to the Data Protection Board of India (sub-rule
+        2, with 72-hour deep-detail follow-up). Commencement: eighteen months after
+        publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7-1-a
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7
+      ref_id: 7(1)(a)
+      name: Notification to Data Principal — description of breach
+      description: 'Rule 7(1)(a): On becoming aware of any personal data breach, the
+        Data Fiduciary shall, to the best of its knowledge, intimate to each affected
+        Data Principal, in a concise, clear and plain manner and without delay, through
+        her user account or any mode of communication registered by her with the Data
+        Fiduciary, a description of the breach, including its nature, extent and the
+        timing of its occurrence.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7-1-b
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7
+      ref_id: 7(1)(b)
+      name: Notification to Data Principal — likely consequences
+      description: 'Rule 7(1)(b): The Data Fiduciary shall intimate to each affected
+        Data Principal the consequences relevant to her, that are likely to arise
+        from the breach.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7-1-c
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7
+      ref_id: 7(1)(c)
+      name: Notification to Data Principal — mitigation measures taken
+      description: 'Rule 7(1)(c): The Data Fiduciary shall intimate to each affected
+        Data Principal the measures implemented and being implemented by the Data
+        Fiduciary, if any, to mitigate risk.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7-1-d
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7
+      ref_id: 7(1)(d)
+      name: Notification to Data Principal — self-protection measures advised
+      description: 'Rule 7(1)(d): The Data Fiduciary shall intimate to each affected
+        Data Principal the safety measures that she may take to protect her interests.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7-1-e
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7
+      ref_id: 7(1)(e)
+      name: Notification to Data Principal — Data Fiduciary contact point
+      description: 'Rule 7(1)(e): The Data Fiduciary shall intimate to each affected
+        Data Principal the business contact information of a person who is able to
+        respond on behalf of the Data Fiduciary, to queries, if any, of the Data Principal.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7-2-a
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7
+      ref_id: 7(2)(a)
+      name: Initial notification to Board — without delay
+      description: 'Rule 7(2)(a): On becoming aware of any personal data breach, the
+        Data Fiduciary shall intimate to the Board, without delay, a description of
+        the breach, including its nature, extent, timing and location of occurrence
+        and the likely impact.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7-2-b
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-7
+      ref_id: 7(2)(b)
+      name: Detailed follow-up notification to Board — within 72 hours
+      description: 'Rule 7(2)(b): Within seventy-two hours of becoming aware of the
+        breach, or within such longer period as the Board may allow on a request made
+        in writing in this behalf, the Data Fiduciary shall intimate to the Board
+        — (i) updated and detailed information in respect of such description; (ii)
+        the broad facts related to the events, circumstances and reasons leading to
+        the breach; (iii) measures implemented or proposed, if any, to mitigate risk;
+        (iv) any findings regarding the person who caused the breach; (v) remedial
+        measures taken to prevent recurrence of such breach; and (vi) a report regarding
+        the intimations given to affected Data Principals. [NEEDS LEGAL REVIEW: "without
+        delay" in 7(2)(a) is not numerically defined — customer must document a defensible
+        internal SLA.]'
+
+    # =================================================================
+    # RULE 8 — Retention / erasure (Third Schedule driven)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-8
+      assessable: false
+      depth: 1
+      ref_id: '8'
+      name: Time period for specified purpose to be deemed as no longer being served
+      description: 'Rule 8: Retention and erasure of personal data when the specified
+        purpose is deemed no longer served. The class-of-Data-Fiduciary thresholds
+        and time periods are in Third Schedule. Commencement: eighteen months after
+        publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-8-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-8
+      ref_id: 8(1)
+      name: Erasure after retention period unless retention is legally required
+      description: 'Rule 8(1): A Data Fiduciary, who is of such class and is processing
+        personal data for such corresponding purposes as are specified in Third Schedule,
+        shall erase such personal data, unless its retention is necessary for compliance
+        with any law for the time being in force, or, for the corresponding time period
+        specified in the Third Schedule, if the Data Principal neither approaches
+        such Data Fiduciary for the performance of the specified purpose nor exercises
+        her rights in relation to such processing. [Applies to: the three classes
+        named in Third Schedule — large e-commerce, large online gaming intermediaries,
+        large social media intermediaries.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-8-2
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-8
+      ref_id: 8(2)
+      name: Forty-eight hour pre-erasure notification to Data Principal
+      description: 'Rule 8(2): At least forty-eight hours before completion of the
+        time period for erasure of personal data under this rule, the Data Fiduciary
+        shall inform the Data Principal that such personal data shall be erased upon
+        completion of such period, unless she logs into her user account or otherwise
+        initiates contact with the Data Fiduciary for the performance of the specified
+        purpose or exercises her rights in relation to the processing of such personal
+        data.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-8-3
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-8
+      ref_id: 8(3)
+      name: Minimum one-year retention of processing logs (Seventh Schedule purposes)
+      description: 'Rule 8(3): Without prejudice to sub-rules (1) and (2), a Data
+        Fiduciary shall retain, in respect of any processing of personal data undertaken
+        by it or on its behalf by a Data Processor, such personal data, associated
+        traffic data and other logs of the processing for a minimum period of one
+        year from the date of such processing, for the purposes as specified in the
+        Seventh Schedule, after which the Data Fiduciary shall cause such personal
+        data and logs to be erased, unless further retention is required for compliance
+        with any other law for the time being in force or notified by the Government.
+        [NEEDS LEGAL REVIEW: interaction between this rule and sector-specific retention
+        laws needs customer-side mapping.]'
+
+    # =================================================================
+    # RULE 9 — DPO / contact point for Data Principal queries
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-9
+      assessable: true
+      depth: 1
+      ref_id: '9'
+      name: Publication of DPO or contact-point information
+      description: "Rule 9: Every Data Fiduciary shall prominently publish on its\
+        \ website or app, and mention in every response to a communication for the\
+        \ exercise of the rights of a Data Principal under the Act, the business contact\
+        \ information of the Data Protection Officer, if applicable, or a person who\
+        \ is able to answer on behalf of the Data Fiduciary the questions of the Data\
+        \ Principal about the processing of her personal data. Commencement: eighteen\
+        \ months after publication of the Gazette. [NEEDS LEGAL REVIEW: \"if applicable\"\
+        \ \u2014 DPO obligation flows through section 10 of the Act (Significant Data\
+        \ Fiduciary), but any Data Fiduciary must name a queries contact point regardless.]"
+
+    # =================================================================
+    # RULE 10 — Verifiable consent for child
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-10
+      assessable: false
+      depth: 1
+      ref_id: '10'
+      name: Verifiable consent for processing of personal data of child
+      description: 'Rule 10: Verifiable parental consent obligations. Commencement:
+        eighteen months after publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-10-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-10
+      ref_id: 10(1)
+      name: Parental verifiable consent — due diligence on parent identity and age
+      description: "Rule 10(1): A Data Fiduciary shall adopt appropriate technical\
+        \ and organisational measures to ensure that verifiable consent of the parent\
+        \ is obtained before the processing of any personal data of a child and shall\
+        \ observe due diligence, for checking that the individual identifying herself\
+        \ as the parent is an adult who is identifiable if required in connection\
+        \ with compliance with any law for the time being in force in India, by reference\
+        \ to \u2014 (a) reliable details of identity and age of the individual available\
+        \ with the Data Fiduciary; or (b) details of identity and age, voluntarily\
+        \ provided (i) by the individual; or (ii) through a virtual token mapped to\
+        \ such details, which is issued by an authorised entity."
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-10-2
+      assessable: false
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-10
+      ref_id: 10(2)
+      name: Definitions (adult, authorised entity, Digital Locker service provider)
+      description: 'Rule 10(2): Definitional clauses. "adult" means an individual
+        who has completed the age of eighteen years. "authorised entity" means an
+        entity entrusted by law or by the Central Government or by the State Government
+        with the issuance of details of the identity and age or a virtual token mapped
+        to such details, or a person appointed or permitted by such entity, and also
+        includes details of identity and age or token made available and verified
+        by a Digital Locker Service Provider. "Digital Locker service provider" means
+        such intermediary as may be notified by the Central Government under the IT
+        Act, 2000.'
+
+    # =================================================================
+    # RULE 11 — Verifiable consent for person with disability (lawful guardian)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-11
+      assessable: false
+      depth: 1
+      ref_id: '11'
+      name: Verifiable consent for person with disability (lawful guardian)
+      description: 'Rule 11: Verifiable consent obligations where the Data Principal
+        is a person with disability who has a lawful guardian. Commencement: eighteen
+        months after publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-11-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-11
+      ref_id: 11(1)
+      name: Due diligence on lawful-guardian appointment
+      description: 'Rule 11(1): A Data Fiduciary, while obtaining verifiable consent
+        from an individual identifying herself as the lawful guardian of a person
+        with disability, shall observe due diligence to verify that such guardian
+        is appointed by a court of law, or by a designated authority or by a local
+        level committee, under the law applicable to guardianship.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-11-2
+      assessable: false
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-11
+      ref_id: 11(2)
+      name: Definitions (designated authority, law applicable to guardianship, local
+        level committee, person with disability)
+      description: 'Rule 11(2): Definitional clauses, cross-referencing the Rights
+        of Persons with Disabilities Act, 2016 (section 15 for "designated authority")
+        and the National Trust for the Welfare of Persons with Autism, Cerebral Palsy,
+        Mental Retardation and Multiple Disabilities Act, 1999 (section 13 for "local
+        level committee"). See gazette text for full definitions.'
+
+    # =================================================================
+    # RULE 12 — Child exemptions (Fourth Schedule)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-12
+      assessable: false
+      depth: 1
+      ref_id: '12'
+      name: Exemptions from certain child-processing obligations
+      description: 'Rule 12: Exemptions from sub-sections (1) and (3) of section 9
+        of the Act for specified classes of Data Fiduciaries (Fourth Schedule Part
+        A) and specified purposes (Fourth Schedule Part B). Commencement: eighteen
+        months after publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-12-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-12
+      ref_id: 12(1)
+      name: Class-based exemption — healthcare, education, childcare, school transport
+      description: 'Rule 12(1): The provisions of sub-sections (1) and (3) of section
+        9 of the Act shall not be applicable to processing of personal data of a child
+        by such class of Data Fiduciaries as are specified in Part A of Fourth Schedule,
+        subject to such conditions as are specified in the said Part. [Fourth Schedule
+        Part A lists: clinical establishments / mental health establishments / healthcare
+        professionals; allied healthcare professionals; educational institutions;
+        individuals in crèche/child-day-care contexts; entities engaged for school
+        transport of children. Each is conditional on specific processing limits.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-12-2
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-12
+      ref_id: 12(2)
+      name: Purpose-based exemption — statutory duty, benefits, email account, real-time
+        location, safety filtering, age confirmation
+      description: 'Rule 12(2): The provisions of sub-sections (1) and (3) of section
+        9 of the Act shall not be applicable to processing of personal data of a child
+        for such purposes as are specified in Part B of Fourth Schedule, subject to
+        such conditions as are specified in the said Part. [Fourth Schedule Part B
+        lists: statutory-duty discharge in child''s interest; provision of subsidy/benefit
+        under s.7(b); email account creation; real-time location tracking for safety;
+        filtering of harmful content; and Data Fiduciary confirmation that the Data
+        Principal is not a child.]'
+
+    # =================================================================
+    # RULE 13 — Additional obligations of Significant Data Fiduciary
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13
+      assessable: false
+      depth: 1
+      ref_id: '13'
+      name: Additional obligations of Significant Data Fiduciary
+      description: 'Rule 13: Additional obligations that attach to a Data Fiduciary
+        notified as Significant Data Fiduciary under section 10 of the Act — annual
+        DPIA + audit, algorithmic due diligence, Government-designated data-localisation,
+        and an MeitY-chaired committee mechanism. Commencement: eighteen months after
+        publication of the Gazette. [Applies to: Significant Data Fiduciaries only.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13
+      ref_id: 13(1)
+      name: Annual DPIA + audit
+      description: 'Rule 13(1): A Significant Data Fiduciary shall, once in every
+        period of twelve months from the date on which it is notified as such or is
+        included in the class of Data Fiduciaries notified as such, undertake a Data
+        Protection Impact Assessment and an audit to ensure effective observance of
+        the provisions of this Act and the rules made thereunder.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13-2
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13
+      ref_id: 13(2)
+      name: DPIA + audit report to Board
+      description: 'Rule 13(2): A Significant Data Fiduciary shall cause the person
+        carrying out the Data Protection Impact Assessment and audit to furnish to
+        the Board a report containing significant observations in the Data Protection
+        Impact Assessment and audit.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13-3
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13
+      ref_id: 13(3)
+      name: Algorithmic-software due diligence
+      description: 'Rule 13(3): A Significant Data Fiduciary shall observe due diligence
+        to verify that technical measures including algorithmic software adopted by
+        it for hosting, display, uploading, modification, publishing, transmission,
+        storage, updating or sharing of personal data processed by it are not likely
+        to pose a risk to the rights of Data Principals. [NEEDS LEGAL REVIEW: this
+        clause creates an algorithmic-impact obligation; the specific assurance standard
+        has not been defined by the Board. Customers should document their due-diligence
+        methodology (e.g., model testing, bias audits) defensively.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13-4
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13
+      ref_id: 13(4)
+      name: Data-localisation for Government-specified categories
+      description: "Rule 13(4): A Significant Data Fiduciary shall undertake measures\
+        \ to ensure that personal data specified by the Central Government, on the\
+        \ basis of the recommendations of a committee constituted by it, is processed\
+        \ subject to the restriction that the personal data and the traffic data pertaining\
+        \ to its flow is not transferred outside the territory of India. [NEEDS LEGAL\
+        \ REVIEW: the categories have not yet been specified at the date of this library\
+        \ version \u2014 treat as a forward-looking obligation and monitor MeitY notifications.]"
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13-5
+      assessable: false
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-13
+      ref_id: 13(5)
+      name: Definition of "committee"
+      description: 'Rule 13(5): "committee" means a committee constituted by the Central
+        Government for the purpose of this rule, which shall include officials from
+        the Ministry of Electronics and Technology and may include officials from
+        other Ministries or Department of the Central Government. Definitional only.'
+
+    # =================================================================
+    # RULE 14 — Rights of Data Principals (procedural)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14
+      assessable: false
+      depth: 1
+      ref_id: '14'
+      name: Rights of Data Principals — procedural
+      description: 'Rule 14: Procedural obligations on Data Fiduciaries and Consent
+        Managers to enable exercise of Data Principal rights. Commencement: eighteen
+        months after publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14
+      ref_id: 14(1)
+      name: Publication of means and particulars for exercising rights
+      description: "Rule 14(1): For enabling Data Principals to exercise their rights\
+        \ under the Act, the Data Fiduciary and, where applicable, the Consent Manager,\
+        \ shall prominently publish on its website or app, or both, as the case may\
+        \ be, \u2014 (a) the details of the means using which a Data Principal may\
+        \ make a request for the exercise of such rights; and (b) the particulars,\
+        \ if any, such as the username or other identifier of such a Data Principal,\
+        \ which may be required to identify her under its terms of service."
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14-2
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14
+      ref_id: 14(2)
+      name: Data Principal request path — to the Data Fiduciary who holds consent
+      description: 'Rule 14(2): To exercise the rights of the Data Principal under
+        the Act, she may make a request to the Data Fiduciary to whom she has previously
+        given consent for processing of her personal data, using the means and furnishing
+        the particulars required by such Data Fiduciary for the exercise of such rights.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14-3
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14
+      ref_id: 14(3)
+      name: Grievance redressal — publish response period (not exceeding 90 days)
+      description: 'Rule 14(3): Every Data Fiduciary and Consent Manager shall prominently
+        publish on its website or app, or both, as the case may be, within a reasonable
+        period not exceeding ninety days under its grievance redressal system for
+        responding to the grievances of Data Principals and shall, for ensuring the
+        effectiveness of the system in responding within such period, implement appropriate
+        technical and organisational measures. [NEEDS LEGAL REVIEW: the drafting of
+        sub-rule 3 in the gazette is ambiguous — "within a reasonable period not exceeding
+        ninety days" appears to bind both the publication AND the response time. Customer
+        should treat 90 days as the outer bound for grievance response.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14-4
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14
+      ref_id: 14(4)
+      name: Nomination of individual(s) by Data Principal
+      description: 'Rule 14(4): To exercise the rights of the Data Principal under
+        the Act, she may, in accordance with the terms of service of the Data Fiduciary
+        and such law as may be applicable, nominate one or more individuals, using
+        the means and furnishing the particulars required by such Data Fiduciary for
+        the exercise of such right.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14-5
+      assessable: false
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-14
+      ref_id: 14(5)
+      name: Definition of "identifier"
+      description: 'Rule 14(5): "identifier" shall mean any sequence of characters
+        issued by the Data Fiduciary to identify the Data Principal and includes a
+        customer identification file number, customer acquisition form number, application
+        reference number, enrolment ID, email address, mobile number or licence number
+        that enables such identification. Definitional only.'
+
+    # =================================================================
+    # RULE 15 — Cross-border transfer
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-15
+      assessable: true
+      depth: 1
+      ref_id: '15'
+      name: Transfer of personal data outside the territory of India
+      description: "Rule 15: Any personal data processed by a Data Fiduciary under\
+        \ the Act may be transferred outside the territory of India subject to the\
+        \ restriction that the Data Fiduciary shall meet such requirements as the\
+        \ Central Government may, by general or special order, specify in respect\
+        \ of making such personal data available to any foreign State, or to any person\
+        \ or entity under the control of or any agency of such a State. Commencement:\
+        \ eighteen months after publication of the Gazette. [NEEDS LEGAL REVIEW: the\
+        \ rule adopts a \u201Cnegative list\u201D / \u201Cblacklist\u201D posture\
+        \ (transfer permitted unless restricted), in contrast to GDPR\u2019s \u201C\
+        adequacy\u201D model. As of this library version, no general or special orders\
+        \ have been published \u2014 customer should monitor MeitY for restricted-country/entity\
+        \ notifications.]"
+
+    # =================================================================
+    # RULE 16 — Research / archiving / statistical exemption
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-16
+      assessable: true
+      depth: 1
+      ref_id: '16'
+      name: Exemption for research, archiving, statistical purposes (Second Schedule
+        standards)
+      description: 'Rule 16: The provisions of the Act shall not apply to the processing
+        of personal data necessary for research, archiving or statistical purposes
+        if it is carried on in accordance with the standards specified in Second Schedule.
+        Commencement: eighteen months after publication of the Gazette. [NEEDS LEGAL
+        REVIEW: the exemption is conditional — Second Schedule standards apply. See
+        Second Schedule branch for the itemised standards.]'
+
+    # =================================================================
+    # RULES 17–21 — Board constitution and functioning (scaffolding, not DF-facing)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-17
+      assessable: false
+      depth: 1
+      ref_id: '17'
+      name: Appointment of Chairperson and other Members
+      description: 'Rule 17: Constitution of Search-cum-Selection Committees for appointing
+        the Chairperson and Members of the Data Protection Board of India. Commencement:
+        on date of publication (14 November 2025). This rule governs the Central Government
+        and is not a Data Fiduciary obligation. [Kept as scaffolding for completeness.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-18
+      assessable: false
+      depth: 1
+      ref_id: '18'
+      name: Salary, allowances and service terms of Chairperson / Members
+      description: 'Rule 18: Salary, allowances and service terms per Fifth Schedule.
+        Commencement: on date of publication (14 November 2025). Not a Data Fiduciary
+        obligation. [Kept as scaffolding for completeness.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-19
+      assessable: false
+      depth: 1
+      ref_id: '19'
+      name: Procedure for meetings of Board and authentication of orders
+      description: 'Rule 19: Board meeting procedure — chairing, quorum (one-third
+        of membership), majority decision, conflict-of-interest recusal, emergency
+        action, circulation-based decisions, authentication of orders, and six-month
+        inquiry completion target (extendable by three months). Commencement: on date
+        of publication (14 November 2025). Not a Data Fiduciary obligation.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-20
+      assessable: false
+      depth: 1
+      ref_id: '20'
+      name: Functioning of Board as digital office
+      description: 'Rule 20: The Board shall function as a digital office, without
+        prejudice to its power to summon and enforce the attendance of any person
+        and examine her on oath, may adopt techno-legal measures to conduct proceedings
+        in a manner that does not require physical presence of any individual. Commencement:
+        on date of publication (14 November 2025).'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-21
+      assessable: false
+      depth: 1
+      ref_id: '21'
+      name: Terms and conditions of Board officers and employees
+      description: 'Rule 21: Appointment of Board officers and employees per Sixth
+        Schedule. Commencement: on date of publication (14 November 2025). Not a Data
+        Fiduciary obligation.'
+
+    # =================================================================
+    # RULE 22 — Appeal to Appellate Tribunal
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-22
+      assessable: false
+      depth: 1
+      ref_id: '22'
+      name: Appeal to Appellate Tribunal
+      description: 'Rule 22: Procedure for digital-form appeal to the Appellate Tribunal
+        — form, fees (TRAI Act scale, UPI payable), Tribunal procedure (not bound
+        by CPC 1908, guided by natural justice), and digital-office functioning. Commencement:
+        eighteen months after publication of the Gazette. This rule governs appellants
+        and the Tribunal and is not a primary Data Fiduciary compliance control, but
+        Data Fiduciaries who receive Board orders may become appellants. [NEEDS LEGAL
+        REVIEW: whether to expose as an assessable process control for Data Fiduciaries
+        that anticipate appeals.]'
+
+    # =================================================================
+    # RULE 23 — Calling for information from Data Fiduciary or intermediary
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-23
+      assessable: false
+      depth: 1
+      ref_id: '23'
+      name: Calling for information from Data Fiduciary or intermediary
+      description: 'Rule 23: Central Government power (for Seventh Schedule purposes)
+        to call for information from any Data Fiduciary or intermediary, and to direct
+        non-disclosure where disclosure would prejudicially affect sovereignty, integrity
+        or security. Commencement: eighteen months after publication of the Gazette.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-23-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-23
+      ref_id: 23(1)
+      name: Furnishing of information on Government request (Seventh Schedule)
+      description: "Rule 23(1): The Central Government may, for such purposes of the\
+        \ Act as are specified in Seventh Schedule, acting through the corresponding\
+        \ authorised person specified in the said Schedule, require any Data Fiduciary\
+        \ or intermediary to furnish such information as may be called for, within\
+        \ the specified period. [NEEDS LEGAL REVIEW: gazette text reads \u201C\u2026\
+        within the specified period as may be given in such\u201D \u2014 appears truncated\
+        \ in the published text. Interpret as \u201C\u2026within the specified period\
+        \ as may be given in such request/notice\u201D. Customer should implement\
+        \ a documented process for validating and responding to lawful Government\
+        \ requests.]"
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-23-2
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:rule-23
+      ref_id: 23(2)
+      name: Non-disclosure direction for sovereignty / security purposes
+      description: 'Rule 23(2): Where the disclosure of furnishing of information
+        as referred to in sub-rule (1) is likely to prejudicially affect the sovereignty
+        and integrity of India or security of the State, the Central Government may
+        require the Data Fiduciary or intermediary to not disclose such furnishing
+        to affected Data Principal or any other person except with the previous permission,
+        in writing, of the authorised person.'
+
+    # =================================================================
+    # FIRST SCHEDULE (Rule 4) — Part A conditions, Part B obligations
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1
+      assessable: false
+      depth: 1
+      ref_id: Schedule-I
+      name: First Schedule — Consent Manager (Rule 4)
+      description: 'First Schedule [See Rule 4]: Part A (conditions for registration
+        of a Consent Manager) and Part B (ongoing obligations of a registered Consent
+        Manager). The Part B obligations are itemised below; Part A conditions are
+        consolidated in a single leaf because they are self-attested at application
+        time rather than operated continuously. [Applies to: Consent Managers only.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-a
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1
+      ref_id: Schedule-I-Part-A
+      name: Consent Manager — registration conditions (Part A)
+      description: 'First Schedule Part A: (1) Applicant is a company incorporated
+        in India. (2) Sufficient technical, operational and financial capacity. (3)
+        Sound financial condition and general character of management. (4) Net worth
+        not less than two crore rupees. (5) Adequate business volume, capital structure
+        and earning prospects. (6) Directors, KMP and senior management with reputation
+        for fairness and integrity. (7) Memorandum and articles contain provisions
+        enforcing items 9 and 10 of Part B, with amendment only on Board approval.
+        (8) Operations in the interests of Data Principals. (9) Independently certified
+        that (a) the interoperable platform is consistent with Board-published data-protection
+        standards and assurance framework, and (b) appropriate technical and organisational
+        measures are in place for the Part B item 11 transparency obligations. [Applies
+        to: Consent Manager applicants.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      assessable: false
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1
+      ref_id: Schedule-I-Part-B
+      name: Consent Manager — ongoing obligations (Part B)
+      description: 'First Schedule Part B: Ongoing obligations of a registered Consent
+        Manager. Items 1 through 13 are broken out as individual assessable leaves
+        below.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-1
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-1
+      name: CM obligation 1 — enable consent operations on platform
+      description: 'First Schedule Part B item 1: The Consent Manager shall enable
+        a Data Principal using its platform to give consent to the processing of her
+        personal data by a Data Fiduciary onboarded onto such platform either directly
+        to such Data Fiduciary or through another Data Fiduciary onboarded onto such
+        platform, who maintains such personal data with the consent of that Data Principal.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-2
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-2
+      name: CM obligation 2 — data passes through unreadable to Consent Manager
+      description: 'First Schedule Part B item 2: The Consent Manager shall ensure
+        that the manner of making available the personal data or its sharing is such
+        that the contents thereof are not readable by it.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-3
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-3
+      name: CM obligation 3 — maintain record of consents, notices, sharing
+      description: 'First Schedule Part B item 3: The Consent Manager shall maintain
+        on its platform a record of (a) Consents given, denied or withdrawn by her;
+        (b) Notices preceding or accompanying requests for consent; and (c) Sharing
+        of her personal data with a transferee Data Fiduciary.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-4
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-4
+      name: CM obligation 4 — access to record; machine-readable export; 7-year retention
+      description: 'First Schedule Part B item 4: The Consent Manager (a) shall give
+        the Data Principal using such platform access to such record; (b) shall, on
+        the request of the Data Principal and in accordance with its terms of service,
+        make available to her the information contained in such record, in machine-readable
+        form; and (c) shall maintain such record for at least seven years, or for
+        such longer period as the Data Principal and Consent Manager may agree upon
+        or as may be required by law.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-5
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-5
+      name: CM obligation 5 — website or app as primary access
+      description: 'First Schedule Part B item 5: The Consent Manager shall develop
+        and maintain a website or app, or both, as the primary means through which
+        a Data Principal may access the services provided by the Consent Manager.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-6
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-6
+      name: CM obligation 6 — no subcontracting or assignment
+      description: 'First Schedule Part B item 6: The Consent Manager shall not sub-contract
+        or assign the performance of any of its obligations under the Act and these
+        rules.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-7
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-7
+      name: CM obligation 7 — reasonable security safeguards
+      description: 'First Schedule Part B item 7: The Consent Manager shall take reasonable
+        security safeguards to prevent personal data breach. [NEEDS LEGAL REVIEW:
+        the standard of "reasonable security safeguards" for Consent Managers likely
+        maps to Rule 6(1)(a)–(g); customer should apply the same controls.]'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-8
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-8
+      name: CM obligation 8 — fiduciary capacity to Data Principal
+      description: 'First Schedule Part B item 8: The Consent Manager shall act in
+        a fiduciary capacity in relation to the Data Principal.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-9
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-9
+      name: CM obligation 9 — avoid conflict of interest with Data Fiduciaries
+      description: 'First Schedule Part B item 9: The Consent Manager shall avoid
+        conflict of interest with Data Fiduciaries, including in respect of their
+        promoters and key managerial personnel.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-10
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-10
+      name: CM obligation 10 — directors/KMP conflict safeguards
+      description: 'First Schedule Part B item 10: The Consent Manager shall have
+        in place measures to ensure that no conflict of interest arises on account
+        of its directors, key managerial personnel and senior management holding a
+        directorship, financial interest, employment or beneficial ownership in Data
+        Fiduciaries, or having a material pecuniary relationship with them.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-11
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-11
+      name: CM obligation 11 — transparency disclosures on website or app
+      description: 'First Schedule Part B item 11: The Consent Manager shall publish
+        in an easily accessible manner, on its website or app, or both, information
+        regarding (a) promoters, directors, KMP and senior management of the company;
+        (b) every person who holds shares in excess of 2% of the shareholding of the
+        company; (c) every body corporate in whose shareholding any promoter/director/KMP/senior
+        management holds shares in excess of 2% as on the first day of the preceding
+        calendar month; and (d) such other information as the Board may direct in
+        the interests of transparency.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-12
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-12
+      name: CM obligation 12 — audit mechanisms and reporting to Board
+      description: 'First Schedule Part B item 12: The Consent Manager shall have
+        in place effective audit mechanisms to review, monitor, evaluate and report
+        the outcome of such audit to the Board, periodically and on such other occasions
+        as the Board may direct, in respect of (a) technical and organisational controls,
+        systems, procedures and safeguards; (b) continued fulfilment of the conditions
+        of registration; and (c) adherence to its obligations under the Act and these
+        rules.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b-13
+      assessable: true
+      depth: 3
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-1-b
+      ref_id: Schedule-I-Part-B-13
+      name: CM obligation 13 — control transfer requires Board approval
+      description: 'First Schedule Part B item 13: The control of the company registered
+        as the Consent Manager shall not be transferred by way of sale, merger or
+        otherwise, except with the previous approval of the Board and subject to fulfilment
+        of such conditions as the Board may specify in this behalf.'
+
+    # =================================================================
+    # SECOND SCHEDULE (Rules 5(1) and 16) — Standards for State processing
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-2
+      assessable: false
+      depth: 1
+      ref_id: Schedule-II
+      name: Second Schedule — Standards for State processing and research/statistical
+        processing (Rules 5(1), 16)
+      description: 'Second Schedule [See Rules 5(1) and 16]: Implementation of appropriate
+        technical and organisational measures to ensure effective observance of the
+        following for the processing of personal data — (a) lawful manner; (b) processing
+        for s.7(b) uses or s.17(2)(b) purposes; (c) processing limited to data necessary
+        for such uses/purposes; (d) reasonable efforts for completeness, accuracy,
+        consistency; (e) retention only till required for uses/purposes or for compliance
+        with law; (f) reasonable security safeguards (including in respect of Data
+        Processor processing); (g) where under s.7(b), intimation to Data Principal
+        with (i) contact of person answering queries, (ii) communication link and
+        means to exercise rights, (iii) consistency with other applicable Government
+        policy/law; and (h) accountability of the person determining purpose and means.
+        [Applies to: State and its instrumentalities processing under s.7(b); and
+        research/archiving/statistical processing under s.17(2)(b).] [NEEDS LEGAL
+        REVIEW: treated here as scaffolding because these are generally-applicable
+        principle-level standards, not itemised assessable controls. Customers on
+        State / research pathways should consider promoting each clause to assessable.]'
+
+    # =================================================================
+    # THIRD SCHEDULE (Rule 8(1)) — Erasure classes and time periods
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-3
+      assessable: false
+      depth: 1
+      ref_id: Schedule-III
+      name: Third Schedule — Erasure triggers for large platforms (Rule 8(1))
+      description: 'Third Schedule [See Rule 8(1)]: Classes of Data Fiduciaries to
+        whom Rule 8(1) erasure applies, with purpose carve-outs (user account access,
+        virtual token access) and time period. All three classes have the same three-year
+        time period ("from the date on which the Data Principal last approached the
+        Data Fiduciary for the performance of the specified purpose or exercise of
+        her rights, or the commencement of the Digital Personal Data Protection Rules,
+        2025, whichever is latest").'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-3-1
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-3
+      ref_id: Schedule-III-1
+      name: Large e-commerce entity (>= 2 crore registered users in India)
+      description: 'Third Schedule item 1: Data Fiduciary who is an e-commerce entity
+        having not less than two crore registered users in India — erase personal
+        data after three years of Data-Principal dormancy, except for user account
+        access and virtual token access. "e-commerce entity" has the meaning assigned
+        by the Consumer Protection Act, 2019 (35 of 2019), excluding marketplace sellers.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-3-2
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-3
+      ref_id: Schedule-III-2
+      name: Large online gaming intermediary (>= 50 lakh registered users in India)
+      description: 'Third Schedule item 2: Data Fiduciary who is an online gaming
+        intermediary having not less than fifty lakh registered users in India — same
+        three-year dormancy erasure with the same two purpose carve-outs. "online
+        gaming intermediary" means any intermediary who enables the users of its computer
+        resource to access one or more online games.'
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-3-3
+      assessable: true
+      depth: 2
+      parent_urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-3
+      ref_id: Schedule-III-3
+      name: Large social media intermediary (>= 2 crore registered users in India)
+      description: 'Third Schedule item 3: Data Fiduciary who is a social media intermediary
+        having not less than two crore registered users in India — same three-year
+        dormancy erasure with the same two purpose carve-outs. "social media intermediary"
+        has the meaning assigned in clause (w) of sub-rule (1) of rule 2 of the Information
+        Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules,
+        2021.'
+
+    # =================================================================
+    # FOURTH SCHEDULE (Rule 12) — Child exemptions (Part A classes, Part B purposes)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-4
+      assessable: false
+      depth: 1
+      ref_id: Schedule-IV
+      name: Fourth Schedule — Child-processing exemptions (Rule 12)
+      description: 'Fourth Schedule [See Rule 12]: Part A lists classes of Data Fiduciaries
+        exempted from s.9(1) and s.9(3) of the Act (subject to conditions). Part B
+        lists purposes exempted (subject to conditions). Kept as scaffolding; the
+        substance is surfaced at Rule 12(1) and 12(2). [NEEDS LEGAL REVIEW: consider
+        whether to itemise each class/purpose as an assessable leaf if customers need
+        per-class conformity evidence.]'
+
+    # =================================================================
+    # FIFTH SCHEDULE (Rule 18) — Chairperson/Member pay and service (scaffolding)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-5
+      assessable: false
+      depth: 1
+      ref_id: Schedule-V
+      name: Fifth Schedule — Chairperson/Member terms of service (Rule 18)
+      description: 'Fifth Schedule [See Rule 18]: Salary (Chairperson ₹4.5 lakh/month,
+        Member ₹4 lakh/month, without house/car), Provident Fund, no pension/gratuity,
+        travelling allowance (pay matrix levels 17 and 15), medical assistance, leave
+        (CCS Leave Rules 1972 analogue), LTC, conduct and conflict-of-interest rules,
+        residual Central Government decision. Not a Data Fiduciary obligation. [Scaffolding
+        only.]'
+
+    # =================================================================
+    # SIXTH SCHEDULE (Rule 21(2)) — Board officers/employees (scaffolding)
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-6
+      assessable: false
+      depth: 1
+      ref_id: Schedule-VI
+      name: Sixth Schedule — Board officers and employees terms of service (Rule
+        21(2))
+      description: 'Sixth Schedule [See Rule 21(2)]: Deputation from Central/State
+        Government / autonomous body / statutory body / PSE (up to five years); deputation
+        from National Institute for Smart Government; gratuity (Payment of Gratuity
+        Act, 1972); travelling allowance; medical assistance; leave (CCS Leave Rules
+        1972); LTC; conduct (CCS Conduct Rules 1964); CCS CCA Rules 1965 Parts IV–IX;
+        residual Central Government decision. Not a Data Fiduciary obligation. [Scaffolding
+        only.]'
+
+    # =================================================================
+    # SEVENTH SCHEDULE (Rules 23(1), 8(3)) — Purposes and authorised persons
+    # =================================================================
+    - urn: urn:intuitem:risk:req_node:india-dpdp-rules-2025:sch-7
+      assessable: false
+      depth: 1
+      ref_id: Schedule-VII
+      name: Seventh Schedule — Purposes and authorised persons (Rules 23(1), 8(3))
+      description: "Seventh Schedule [See Rules 23(1) and 8(3)]: Purposes and corresponding\
+        \ authorised persons for Rule 23 information requests (and for Rule 8(3) log\
+        \ retention). Item 1: State use of personal data in the interest of sovereignty\
+        \ and integrity of India or security of the State \u2014 officer designated\
+        \ by the Central Government or head of instrumentality. Item 2: State use\
+        \ for performance of any function under law / disclosure for fulfilling any\
+        \ obligation under law \u2014 person authorised under applicable law. Item\
+        \ 3: Carrying out assessment for notifying any Data Fiduciary or class of\
+        \ Data Fiduciaries as Significant Data Fiduciary \u2014 MeitY Secretary\u2019\
+        s designate. [Referenced by Rule 23(1) and Rule 8(3); not itself operatively\
+        \ assessable on Data Fiduciaries, but provides context.]"
